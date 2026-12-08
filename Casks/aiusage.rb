@@ -1,6 +1,6 @@
 cask "aiusage" do
-  version "0.22.0"
-  sha256 "92223478c7cfad2fc9f85f9d839c32d904ac8c9c5d1151b779a50d3c5f7d8351"
+  version "0.22.1"
+  sha256 "03860ee81afc91b64e808cfaff532ff18a4c43f285bc8386a1fc811197676c18"
 
   url "https://github.com/dowoonlee/ai-service-usage/releases/download/v#{version}/AIUsage.zip"
   name "AI Usage"
